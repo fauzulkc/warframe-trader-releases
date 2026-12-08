@@ -28,7 +28,7 @@ decrypted on your machine; nothing about your account leaves it.
 
 ## Installing
 
-Download **Warframe Trader Setup _x.y.z_.exe** and run it — per-user, no admin needed. There is also
+Download ****Warframe.Trader.Setup.<version>.exe**** and run it — per-user, no admin needed. There is also
 a portable `.exe` if you would rather not install anything.
 
 Windows will show a blue **"Windows protected your PC"** box, because these builds are not
@@ -36,7 +36,7 @@ code-signed. Click **More info → Run anyway**. Verify the download against `SH
 would like to be sure:
 
 ```powershell
-Get-FileHash "Warframe Trader Setup 1.5.0.exe" -Algorithm SHA256
+Get-FileHash "Warframe.Trader.Setup.1.5.0.exe" -Algorithm SHA256
 ```
 
 ## Privacy
