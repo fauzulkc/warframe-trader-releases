@@ -28,7 +28,7 @@ decrypted on your machine; nothing about your account leaves it.
 
 ## Installing
 
-Download ****Warframe.Trader.Setup.<version>.exe**** and run it — per-user, no admin needed. There is also
+Download **Warframe.Trader.Setup.<version>.exe** and run it — per-user, no admin needed. There is also
 a portable `.exe` if you would rather not install anything.
 
 Windows will show a blue **"Windows protected your PC"** box, because these builds are not
